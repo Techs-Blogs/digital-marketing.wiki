@@ -27,6 +27,7 @@ Several pathways lead to obtaining permanent residency in Portugal. Some common 
 To apply for permanent residence in Portugal, you must meet certain eligibility criteria. These typically include:
 
 Five consecutive years of legal residency in Portugal.
+
 Proof of stable income or employment, ensuring you can support yourself and any dependents.
 Basic knowledge of the Portuguese language (A2 level). This is a requirement to demonstrate integration into Portuguese society.
 No significant criminal record, as background checks are part of the application process.
@@ -34,6 +35,7 @@ Health insurance (if not covered by Portuguese public health services).
 It’s important to note that specific requirements can vary based on your initial visa type and individual circumstances.
 
 # How to Apply for Portugal Permanent Residence
+
 The application process for [Portugal permanent residence](https://dudigitalglobal.com/migrate-world/) is straightforward but requires preparation. Here’s a step-by-step guide to help you through:
 
 **Gather the Required Documents:** You’ll need proof of your residency, income, health insurance, and other supporting documents. Make sure to have your criminal background check ready, as well as certificates demonstrating your Portuguese language proficiency.
