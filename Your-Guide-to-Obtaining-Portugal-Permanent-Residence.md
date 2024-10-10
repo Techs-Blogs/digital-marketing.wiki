@@ -5,16 +5,20 @@ Portugal has become an increasingly popular destination for expats and global in
 Permanent residence in Portugal allows you to live in the country indefinitely without the need to renew your visa. As a permanent resident, you gain access to numerous benefits that enhance your quality of life:
 
 Right to live and work in Portugal indefinitely without restrictions on employment or self-employment.
+
 Freedom of movement within the Schengen Area, allowing travel across 26 European countries.
+
 Access to Portugal's public services, including healthcare and education, just like Portuguese citizens.
+
 Eligibility for citizenship after maintaining permanent residence for five years.
+
 Portugal’s stable economy, mild climate, and relaxed lifestyle make it a top choice for many seeking a long-term home in Europe.
 
 # **Who Can Apply for Portugal Permanent Residence?**
 
 Several pathways lead to obtaining permanent residency in Portugal. Some common routes include:
-
-**Golden Visa Program:** One of the fastest and most popular ways for non-EU citizens to gain permanent residency is through Portugal’s Golden Visa Program. This requires an investment in Portuguese real estate, job creation, or capital transfer, with residency benefits following after five years of maintaining the investment.
+a 
+**Golden Visa Program:** One of the fastest and most popular ways for non-EU citizens to gain permanent residency is through [Portugal’s golden visa program](https://en.wikipedia.org/wiki/Portugal_Golden_Visa). This requires an investment in Portuguese real estate, job creation, or capital transfer, with residency benefits following after five years of maintaining the investment.
 
 **D7 Visa:** This visa is for individuals who can demonstrate a stable income, including retirees and remote workers. After five years on a D7 visa, you can apply for permanent residency.
 
