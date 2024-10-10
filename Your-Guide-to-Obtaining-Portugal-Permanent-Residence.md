@@ -38,7 +38,7 @@ It’s important to note that specific requirements can vary based on your initi
 
 The application process for [Portugal permanent residence](https://dudigitalglobal.com/migrate-world/) is straightforward but requires preparation. Here’s a step-by-step guide to help you through:
 
-**Gather the Required Documents:** You’ll need proof of your residency, income, health insurance, and other supporting documents. Make sure to have your criminal background check ready, as well as certificates demonstrating your Portuguese language proficiency.
+## Gather the Required Documents: You’ll need proof of your residency, income, health insurance, and other supporting documents. Make sure to have your criminal background check ready, as well as certificates demonstrating your Portuguese language proficiency.
 
 ## Submit Your Application: Applications are typically submitted at the local SEF (Serviço de Estrangeiros e Fronteiras) office. It’s recommended to schedule an appointment in advance as waiting times may vary.
 
