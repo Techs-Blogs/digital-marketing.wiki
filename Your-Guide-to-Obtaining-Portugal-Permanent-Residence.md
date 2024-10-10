@@ -40,7 +40,7 @@ The application process for [Portugal permanent residence](https://dudigitalglob
 
 **Gather the Required Documents:** You’ll need proof of your residency, income, health insurance, and other supporting documents. Make sure to have your criminal background check ready, as well as certificates demonstrating your Portuguese language proficiency.
 
-## **Submit Your Application:** Applications are typically submitted at the local SEF (Serviço de Estrangeiros e Fronteiras) office. It’s recommended to schedule an appointment in advance as waiting times may vary.
+**Submit Your Application:** Applications are typically submitted at the local SEF (Serviço de Estrangeiros e Fronteiras) office. It’s recommended to schedule an appointment in advance as waiting times may vary.
 
 **Attend the Interview:** Once your application is submitted, you may be called in for an interview. Be prepared to answer questions related to your time in Portugal and provide any additional documentation requested by the authorities.
 
