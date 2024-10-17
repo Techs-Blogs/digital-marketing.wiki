@@ -58,7 +58,7 @@ Segmenting IoT devices into different parts of the network limits the potential 
 
 As IoT adoption grows, manufacturers are beginning to adopt security-by-design principles. This approach involves integrating security features at the early stages of device development, rather than as an afterthought. From hardware encryption to tamper-proofing, designing secure devices from the start is becoming the standard.
 
-**# The Role of AI and Blockchain in IoT Security**
+# The Role of AI and Blockchain in IoT Security
 
 Emerging technologies like artificial intelligence (AI) and blockchain are playing an increasingly important role in IoT security:
 
