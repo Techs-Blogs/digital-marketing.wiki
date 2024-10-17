@@ -12,7 +12,7 @@ The rapid expansion of IoT devices in industries like healthcare, smart cities, 
 
 **Compliance issues:** Data protection regulations like GDPR require strict control over how data is handled and stored. A security breach can result in legal consequences.
 
-**# Common IoT Vulnerabilities**
+# Common IoT Vulnerabilities
 
 To develop effective [Iot security solutions](https://www.webisdom.com/services/internet-of-things/), it’s essential to understand the vulnerabilities associated with connected devices:
 
